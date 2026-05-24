@@ -1,0 +1,21 @@
+{
+  "name": "shuanglong-scenic-website",
+  "version": "1.0.0",
+  "description": "双龙风景区AI观光网站 - 开源观光平台",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx serve . -l 3000"
+  },
+  "keywords": ["旅游", "AI", "双龙风景区", "观光", "开源"],
+  "author": "双龙风景区观光团队",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/shuanglong-scenic-website.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/shuanglong-scenic-website/issues"
+  },
+  "homepage": "https://github.com/yourusername/shuanglong-scenic-website#readme"
+}

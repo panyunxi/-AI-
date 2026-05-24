@@ -1,0 +1,814 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="双龙风景区AI观光网站 - 带您沉浸式游览国家5A级景区，体验AI定制导游服务，了解蝶变发展故事">
+  <meta name="keywords" content="双龙风景区,旅游,AI导游,金华旅游,溶洞,观光,蝶变,绿水青山">
+  <title>双龙风景区 - AI智能观光平台</title>
+  
+  <!-- 样式文件 -->
+  <link rel="stylesheet" href="css/style.css">
+  
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏞️</text></svg>">
+</head>
+<body>
+  <!-- ========== 导航栏 ========== -->
+  <nav class="navbar">
+    <div class="container">
+      <div class="nav-brand">
+        <span class="logo">🏞️</span>
+        <span>双龙风景区</span>
+      </div>
+      <ul class="nav-menu">
+        <li><a href="#home" class="nav-link">首页</a></li>
+        <li><a href="#butterfly" class="nav-link">蝶变故事</a></li>
+        <li><a href="#attractions" class="nav-link">景点游览</a></li>
+        <li><a href="#routes" class="nav-link">推荐路线</a></li>
+        <li><a href="#transportation" class="nav-link">交通指南</a></li>
+        <li><a href="#reviews" class="nav-link">游客评价</a></li>
+        <li><a href="#faq" class="nav-link">常见问题</a></li>
+        <li><a href="#" class="nav-link" id="ai-settings-btn">AI设置</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ========== 英雄区域 ========== -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1>🌟 欢迎来到双龙风景区</h1>
+      <p class="hero-subtitle">国家5A级旅游景区 | 溶洞奇观 | AI智能导游</p>
+      <p class="hero-desc">
+        探索双龙洞的神秘、冰壶洞的壮观、朝真洞的幽静...<br>
+        让AI导游"小双"带您开启一段难忘的旅程！<br>
+        <span style="font-size: 0.9rem; margin-top: 10px; display: inline-block;">
+          ✨ 从"溶洞观光"到"全域旅游"的蝶变之路
+        </span>
+      </p>
+      <div class="hero-buttons">
+        <button class="cta-button" onclick="startTour()">🚀 开始观光之旅</button>
+        <button class="cta-button" onclick="scrollToSection('#butterfly')" style="background: #6fb98f; margin-left: 15px;">📖 了解蝶变故事</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 蝶变故事板块 ========== -->
+  <section id="butterfly" class="section" style="background: linear-gradient(135deg, #f0f7f5 0%, #e8f5e9 100%);">
+    <div class="container">
+      <h2 class="section-title">🦋 双龙的蝶变之路</h2>
+      <p style="text-align: center; color: #666; margin-bottom: 40px; max-width: 800px; margin-left: auto; margin-right: auto;">
+        践行"绿水青山就是金山银山"理念，双龙风景区实现了从"一处溶洞"到"全域景区"的华丽转身<br>
+        这是金华旅游发展史上的精彩篇章
+      </p>
+
+      <!-- 三变框架 -->
+      <div class="butterfly-grid">
+        <div class="butterfly-card">
+          <div class="butterfly-icon">🏔️</div>
+          <h3>第一变：溶洞 → 整山</h3>
+          <p>过去，游客只见溶洞不见山。如今，景区整合周边资源，实施"整山开发"战略，将鹿田水库、尖峰山等纳入统一规划，实现了从"点"到"面"的跨越。</p>
+          <div class="butterfly-stats">
+            <div class="stat-item">
+                <span class="stat-number">32亿</span>
+                <span class="stat-label">投资金额</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number">5A</span>
+                <span class="stat-label">景区等级</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="butterfly-card">
+            <div class="butterfly-icon">🌟</div>
+            <h3>第二变：老景区 → 青春态</h3>
+            <p>32亿元投入，打造青春化、网红化景区。引入主理人团队，打造"双龙IP"，开发文创产品，让百年景区焕发青春活力。</p>
+            <div class="butterfly-stats">
+              <div class="stat-item">
+                <span class="stat-number">8+</span>
+                <span class="stat-label">新景点</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number">100+</span>
+                <span class="stat-label">文创产品</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="butterfly-card">
+            <div class="butterfly-icon">🌍</div>
+            <h3>第三变：地方 → 世界</h3>
+            <p>从金华人的后花园，到长三角的旅游目的地，再到面向世界的国家级5A景区。双龙正以开放姿态，迎接全球游客。</p>
+            <div class="butterfly-stats">
+              <div class="stat-item">
+                <span class="stat-number">500万+</span>
+                <span class="stat-label">年游客量</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number">50+</span>
+                <span class="stat-label">合作国家</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      <!-- 五字密码 -->
+      <div class="password-section">
+        <h3 style="text-align: center; color: #2c7873; margin-bottom: 30px;">🔑 张健市长的"五字密码"</h3>
+        <div class="password-grid">
+          <div class="password-item">
+            <div class="password-letter">绿</div>
+            <p>守护生态底色</p>
+          </div>
+          <div class="password-item">
+            <div class="password-letter">文</div>
+            <p>挖掘文化内涵</p>
+          </div>
+          <div class="password-item">
+            <div class="password-letter">创</div>
+            <p>创新旅游业态</p>
+          </div>
+          <div class="password-item">
+            <div class="password-letter">融</div>
+            <p>融合多元产业</p>
+          </div>
+          <div class="password-item">
+            <div class="password-letter">享</div>
+            <p>共享发展成果</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 思政教育提示 -->
+      <div class="education-tip">
+        <h4>🎓 研学旅行 & 思政教育</h4>
+        <p>双龙风景区的"蝶变"故事，是"绿水青山就是金山银山"理念的生动实践，非常适合开展：</p>
+        <ul>
+          <li>中小学生研学旅行</li>
+          <li>大学生思政实践活动</li>
+          <li>党建主题活动</li>
+          <li>企业文化团建</li>
+        </ul>
+        <p style="margin-top: 15px;">
+          <strong>预约电话：</strong>0579-82598088 &nbsp;|&nbsp; 
+          <strong>公众号：</strong>双龙风景区
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 景点游览 ========== -->
+  <section id="attractions" class="section">
+    <div class="container">
+      <h2 class="section-title">🏞️ 景点游览</h2>
+      <p style="text-align: center; color: #666; margin-bottom: 30px;">
+        点击下方景点卡片，了解详细信息；也可随时打开AI聊天窗口提问
+      </p>
+      
+      <!-- 景点筛选 -->
+      <div class="attraction-filters" style="text-align: center; margin-bottom: 30px;">
+        <button class="filter-btn active" onclick="filterAttractions('all')">全部</button>
+        <button class="filter-btn" onclick="filterAttractions('溶洞')">溶洞奇观</button>
+        <button class="filter-btn" onclick="filterAttractions('自然景观')">自然景观</button>
+        <button class="filter-btn" onclick="filterAttractions('文化古迹')">文化古迹</button>
+        <button class="filter-btn" onclick="filterAttractions('文化体验')">文化体验</button>
+      </div>
+      
+      <div id="attractions-container" class="attractions-grid">
+        <!-- 景点卡片将通过JavaScript动态生成 -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 推荐路线 ========== -->
+  <section id="routes" class="section" style="background: #f0f7f5;">
+    <div class="container">
+      <h2 class="section-title">🗺️ 推荐游览路线</h2>
+      <p style="text-align: center; color: #666; margin-bottom: 30px;">
+        根据您的兴趣和时间，选择最适合的游览路线
+      </p>
+      <div id="routes-container" class="routes-grid">
+        <!-- 路线卡片将通过JavaScript动态生成 -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 交通指南 ========== -->
+  <section id="transportation" class="section">
+    <div class="container">
+      <h2 class="section-title">🚗 交通指南</h2>
+      <p style="text-align: center; color: #666; margin-bottom: 40px;">
+        多种交通方式，轻松到达双龙风景区
+      </p>
+
+      <div class="transport-grid">
+        <!-- 自驾路线 -->
+        <div class="transport-card">
+          <div class="transport-icon">🚙</div>
+          <h3>自驾路线</h3>
+          <div class="transport-content">
+            <p><strong>导航地址：</strong>浙江省金华市婺城区罗店镇双龙风景区</p>
+            <ul>
+              <li>上海方向：沪昆高速 → 杭金衢高速 → 金华出口 → 约30分钟</li>
+              <li>杭州方向：杭金衢高速 → 金华出口 → 约2小时</li>
+              <li>温州方向：金丽温高速 → 金华出口 → 约2.5小时</li>
+            </ul>
+            <div class="transport-tip">
+              <strong>停车信息：</strong>景区有大型停车场，500+车位，停车费10元/次
+            </div>
+          </div>
+        </div>
+
+        <!-- 公共交通 -->
+        <div class="transport-card">
+          <div class="transport-icon">🚌</div>
+          <h3>公共交通</h3>
+          <div class="transport-content">
+            <p><strong>推荐方式：</strong></p>
+            <ul>
+              <li><strong>Y3路旅游专线：</strong>金华市区直达景区，票价2元，约40分钟</li>
+              <li><strong>高铁+打车：</strong>到金华站后打车约30分钟（约50元）</li>
+              <li><strong>高铁+公交：</strong>到金华站后，乘公交到市区转Y3路</li>
+            </ul>
+            <div class="transport-tip">
+              <strong>温馨提示：</strong>节假日建议早点出发，避免堵车
+            </div>
+          </div>
+        </div>
+
+        <!-- 实用信息 -->
+        <div class="transport-card">
+          <div class="transport-icon">ℹ️</div>
+          <h3>实用信息</h3>
+          <div class="transport-content">
+            <p><strong>联系方式：</strong></p>
+            <ul>
+              <li>咨询电话：0579-82598088</li>
+              <li>官方网站：http://www.jhsl.com.cn</li>
+              <li>微信公众号：双龙风景区</li>
+            </ul>
+            <p><strong>开放时间：</strong></p>
+            <ul>
+              <li>景区：8:00-17:00（夏季延长至17:30）</li>
+              <li>鹿田水库：全天开放</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 游客评价 ========== -->
+  <section id="reviews" class="section" style="background: #f0f7f5;">
+    <div class="container">
+      <h2 class="section-title">💬 游客评价</h2>
+      <p style="text-align: center; color: #666; margin-bottom: 40px;">
+        听听其他游客的真实评价，为您的旅程提供参考
+      </p>
+
+      <div id="reviews-container" class="reviews-grid">
+        <!-- 评价卡片将通过JavaScript动态生成 -->
+      </div>
+
+      <!-- 提交评价 -->
+      <div style="text-align: center; margin-top: 40px;">
+        <button class="cta-button" onclick="showReviewForm()" style="background: #6fb98f;">✍️ 写评价</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 常见问题 ========== -->
+  <section id="faq" class="section">
+    <div class="container">
+      <h2 class="section-title">❓ 常见问题</h2>
+      <p style="text-align: center; color: #666; margin-bottom: 30px;">
+        游览前先了解一下这些常见问题吧！
+      </p>
+      <div id="faq-container" class="faq-list">
+        <!-- FAQ将通过JavaScript动态生成 -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 实用信息 ========== -->
+  <section class="section" style="background: #fff8e1; padding: 40px 20px;">
+    <div class="container">
+      <h2 style="text-align: center; color: #2c7873; margin-bottom: 30px;">📝 实用信息小贴士</h2>
+      
+      <div class="tips-grid">
+        <div class="tip-card">
+          <h4>🧥 穿着建议</h4>
+          <ul>
+            <li>洞内温度14-17℃，建议带薄外套</li>
+            <li>穿防滑舒适的鞋子（洞内湿滑）</li>
+            <li>夏季带遮阳帽，洞外行走需要</li>
+          </ul>
+        </div>
+
+        <div class="tip-card">
+          <h4>📸 最佳拍照时间</h4>
+          <ul>
+            <li>上午9-11点：光线柔和</li>
+            <li>下午3-5点：夕阳西下，很美</li>
+            <li>避免中午12-2点，光线太强</li>
+          </ul>
+        </div>
+
+        <div class="tip-card">
+          <h4>🎒 携带物品</h4>
+          <ul>
+            <li>水和零食（景区内物价稍高）</li>
+            <li>相机/手机（景点超美，多拍照）</li>
+            <li>雨具（雨季前来建议携带）</li>
+          </ul>
+        </div>
+
+        <div class="tip-card">
+          <h4>⚠️ 注意事项</h4>
+          <ul>
+            <li>保护生态环境，不要乱扔垃圾</li>
+            <li>尊重宗教信仰，金华观内保持安静</li>
+            <li>节假日人多，建议早点到达或错峰出行</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 页脚 ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; text-align: left; margin-bottom: 30px;">
+        <div>
+          <h3 style="margin-bottom: 15px;">🏞️ 双龙风景区</h3>
+          <p style="font-size: 0.9rem; line-height: 1.8;">
+            国家5A级旅游景区<br>
+            地址：浙江省金华市婺城区罗店镇<br>
+            电话：0579-82598088
+          </p>
+        </div>
+        <div>
+          <h3 style="margin-bottom: 15px;">🔗 快速链接</h3>
+          <ul style="list-style: none; padding: 0; font-size: 0.9rem; line-height: 1.8;">
+            <li><a href="#home" style="color: white; text-decoration: none;">首页</a></li>
+            <li><a href="#butterfly" style="color: white; text-decoration: none;">蝶变故事</a></li>
+            <li><a href="#attractions" style="color: white; text-decoration: none;">景点游览</a></li>
+            <li><a href="#routes" style="color: white; text-decoration: none;">推荐路线</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 style="margin-bottom: 15px;">📧 联系我们</h3>
+          <p style="font-size: 0.9rem; line-height: 1.8;">
+            邮箱：your-email@example.com<br>
+            GitHub：<a href="https://github.com/yourusername/shuanglong-scenic-website" style="color: white;">项目仓库</a><br>
+            微信公众号：双龙风景区
+          </p>
+        </div>
+      </div>
+      
+      <hr style="border: rgba(255,255,255,0.2); margin: 20px 0;">
+      
+      <p>© 2026 双龙风景区AI观光平台 | 开源项目 MIT License</p>
+      <p style="margin-top: 10px; font-size: 0.9rem;">
+        🌟 本项目采用MIT协议开源，欢迎贡献代码和提出建议！<br>
+        📧 联系我们：your-email@example.com
+      </p>
+      <div style="margin-top: 15px;">
+        <a href="https://github.com/yourusername/shuanglong-scenic-website" 
+           style="color: white; text-decoration: none; margin: 0 10px;">
+          GitHub仓库
+        </a>
+        <a href="#" onclick="showAbout()" style="color: white; text-decoration: none; margin: 0 10px;">
+          关于项目
+        </a>
+        <a href="#" onclick="showPrivacyPolicy()" style="color: white; text-decoration: none; margin: 0 10px;">
+          隐私政策
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========== AI聊天按钮 ========== -->
+  <button class="chat-toggle" id="chat-toggle" title="打开AI导游聊天">🤖</button>
+
+  <!-- ========== AI聊天窗口 ========== -->
+  <div class="chat-window" id="chat-window">
+    <div class="chat-header">
+      <h3>🤖 AI导游 - 小双</h3>
+      <button class="chat-close" id="chat-close">×</button>
+    </div>
+    <div class="chat-messages" id="chat-messages">
+      <!-- 聊天消息将在这里显示 -->
+    </div>
+    <div class="chat-input-area">
+      <input type="text" 
+             class="chat-input" 
+             id="chat-input" 
+             placeholder="请输入您的问题...">
+      <button class="chat-send" id="chat-send">发送</button>
+    </div>
+    <div style="padding: 10px; background: #f9f9f9; border-top: 1px solid #eee; display: flex; gap: 10px;">
+      <button onclick="document.getElementById('feedback-modal').style.display='block'" 
+              style="flex: 1; padding: 8px; background: #6fb98f; color: white; border: none; border-radius: 5px; cursor: pointer; font-size: 0.9rem;">
+        💬 反馈建议
+      </button>
+      <button onclick="showQuickQuestions()" 
+              style="flex: 1; padding: 8px; background: #2c7873; color: white; border: none; border-radius: 5px; cursor: pointer; font-size: 0.9rem;">
+        ❓ 常见问题
+      </button>
+    </div>
+  </div>
+
+  <!-- ========== 景点详情模态框 ========== -->
+  <div class="modal" id="attraction-modal">
+    <div class="modal-content" style="max-width: 800px;">
+      <div class="modal-header">
+        <h2>景点详情</h2>
+        <button class="modal-close" id="attraction-modal-close">×</button>
+      </div>
+      <div id="attraction-detail-content">
+        <!-- 景点详情将在这里显示 -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== AI设置模态框 ========== -->
+  <div class="modal" id="ai-settings-modal">
+    <div class="modal-content" style="max-width: 600px;">
+      <div class="modal-header">
+        <h2>🤖 AI导游设置</h2>
+        <button class="modal-close" id="ai-settings-close">×</button>
+      </div>
+      <div class="modal-body">
+        <!-- AI性格设置 -->
+        <p style="color: #666; margin-bottom: 25px;">
+          调整AI导游的性格特点，让它以您喜欢的方式为您服务！<br>
+          <small>提示：调整后记得点击"保存设置"哦~</small>
+        </p>
+
+        <!-- 专业度 -->
+        <div class="setting-item">
+          <label>专业度：<span class="setting-value" id="ai-professionalism-value">70</span></label>
+          <input type="range" 
+                 class="setting-slider" 
+                 id="ai-professionalism" 
+                 min="0" 
+                 max="100" 
+                 value="70"
+                 oninput="document.getElementById('ai-professionalism-value').textContent = this.value">
+          <div class="setting-hint">← 幽默风趣 &nbsp;&nbsp;&nbsp; 专业严谨 →</div>
+        </div>
+
+        <!-- 互动性 -->
+        <div class="setting-item">
+          <label>互动性：<span class="setting-value" id="ai-interactivity-value">60</span></label>
+          <input type="range" 
+                 class="setting-slider" 
+                 id="ai-interactivity" 
+                 min="0" 
+                 max="100" 
+                 value="60"
+                 oninput="document.getElementById('ai-interactivity-value').textContent = this.value">
+          <div class="setting-hint">← 简洁回答 &nbsp;&nbsp;&nbsp; 详细互动 →</div>
+        </div>
+
+        <!-- 语言风格 -->
+        <div class="setting-item">
+          <label>语言风格：<span class="setting-value" id="ai-languageStyle-value">50</span></label>
+          <input type="range" 
+                 class="setting-slider" 
+                 id="ai-languageStyle" 
+                 min="0" 
+                 max="100" 
+                 value="50"
+                 oninput="document.getElementById('ai-languageStyle-value').textContent = this.value">
+          <div class="setting-hint">← 正式书面 &nbsp;&nbsp;&nbsp; 轻松口语 →</div>
+        </div>
+
+        <!-- 热情度 -->
+        <div class="setting-item">
+          <label>热情度：<span class="setting-value" id="ai-enthusiasm-value">80</span></label>
+          <input type="range" 
+                 class="setting-slider" 
+                 id="ai-enthusiasm" 
+                 min="0" 
+                 max="100" 
+                 value="80"
+                 oninput="document.getElementById('ai-enthusiasm-value').textContent = this.value">
+          <div class="setting-hint">← 冷静客观 &nbsp;&nbsp;&nbsp; 热情活泼 →</div>
+        </div>
+
+        <!-- 知识深度 -->
+        <div class="setting-item">
+          <label>知识深度：<span class="setting-value" id="ai-knowledgeDepth-value">70</span></label>
+          <input type="range" 
+                 class="setting-slider" 
+                 id="ai-knowledgeDepth" 
+                 min="0" 
+                 max="100" 
+                 value="70"
+                 oninput="document.getElementById('ai-knowledgeDepth-value').textContent = this.value">
+          <div class="setting-hint">← 浅显易懂 &nbsp;&nbsp;&nbsp; 深入专业 →</div>
+        </div>
+
+        <hr style="border: none; border-top: 1px solid #eee; margin: 30px 0;">
+
+        <!-- 高级选项：DeepSeek API配置（默认隐藏） -->
+        <div style="margin-bottom: 20px;">
+          <button onclick="toggleAdvancedSettings()" 
+                  style="width: 100%; padding: 10px; background: #f0f7f5; color: #2c7873; border: 1px solid #2c7873; border-radius: 5px; cursor: pointer; font-size: 0.9rem;">
+            ⚙️ 高级选项：DeepSeek AI 配置（可选）
+          </button>
+        </div>
+
+        <!-- 高级选项内容（默认隐藏） -->
+        <div id="advanced-settings" style="display: none;">
+          <div style="background: #f0f7f5; padding: 20px; border-radius: 8px; margin-bottom: 20px;">
+            <p style="color: #666; font-size: 0.9rem; margin-bottom: 15px;">
+              接入DeepSeek API后，AI导游将使用真实AI模型回答问题，更加智能自然！<br>
+              <small>💡 获取API密钥：访问 <a href="https://platform.deepseek.com/" target="_blank" style="color: #2c7873;">https://platform.deepseek.com/</a></small>
+            </p>
+            
+            <!-- API启用开关 -->
+            <div style="display: flex; align-items: center; margin-bottom: 15px;">
+              <label style="flex: 1; font-weight: 500;">启用DeepSeek AI：</label>
+              <label class="switch" style="position: relative; display: inline-block; width: 50px; height: 24px;">
+                <input type="checkbox" id="api-enabled" style="opacity: 0; width: 0; height: 0;">
+                <span style="position: absolute; cursor: pointer; top: 0; left: 0; right: 0; bottom: 0; background-color: #ccc; transition: .4s; border-radius: 24px;"></span>
+                <style>
+                  .switch input:checked + span { background-color: #2c7873; }
+                  .switch input:checked + span:before { transform: translateX(26px); }
+                  .switch span:before { position: absolute; content: ''; height: 18px; width: 18px; left: 3px; bottom: 3px; background-color: white; transition: .4s; border-radius: 50%; }
+                </style>
+              </label>
+            </div>
+
+            <!-- API密钥输入 -->
+            <div style="margin-bottom: 15px;">
+              <label style="display: block; margin-bottom: 8px; font-weight: 500;">API密钥：</label>
+              <input type="password" 
+                     id="api-key" 
+                     style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 5px; font-size: 0.9rem;"
+                     placeholder="请输入您的DeepSeek API密钥（sk-...）">
+            </div>
+
+            <!-- 测试连接按钮 -->
+            <div style="display: flex; gap: 10px;">
+              <button onclick="testAPIConnection()" 
+                      style="flex: 1; padding: 10px; background: #6fb98f; color: white; border: none; border-radius: 5px; cursor: pointer; font-size: 0.9rem;">
+                🔍 测试连接
+              </button>
+              <button onclick="clearAPIConfig()" 
+                      style="flex: 1; padding: 10px; background: #ff6b6b; color: white; border: none; border-radius: 5px; cursor: pointer; font-size: 0.9rem;">
+                🗑️ 清除配置
+              </button>
+            </div>
+
+            <!-- 连接状态显示 -->
+            <div id="api-status" style="margin-top: 15px; padding: 10px; border-radius: 5px; font-size: 0.85rem; display: none;">
+              <!-- 状态信息将在这里显示 -->
+            </div>
+          </div>
+        </div>
+
+        <div class="modal-actions">
+          <button class="btn-reset" id="ai-settings-reset">重置默认</button>
+          <button class="btn-save" id="ai-settings-save">保存设置</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== 反馈模态框 ========== -->
+  <div class="modal" id="feedback-modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2>💬 提交反馈建议</h2>
+        <button class="modal-close" id="feedback-close">×</button>
+      </div>
+      <div class="modal-body">
+        <p style="color: #666; margin-bottom: 20px;">
+          您的反馈将帮助AI导游变得更聪明！<br>
+          请描述您希望AI改进的地方，比如回答更准确、更幽默等。
+        </p>
+        <textarea id="feedback-input" 
+                  style="width: 100%; height: 150px; padding: 15px; border: 1px solid #ddd; border-radius: 8px; font-size: 1rem; resize: vertical;"
+                  placeholder="请输入您的反馈建议...&#10;&#10;例如：&#10;- 希望AI回答更专业详细一些&#10;- 希望AI更幽默风趣&#10;- 希望增加更多景点信息"></textarea>
+        
+        <div style="margin-top: 20px; padding: 15px; background: #f0f7f5; border-radius: 8px;">
+          <p style="font-size: 0.9rem; color: #666; margin: 0;">
+            💡 <strong>提示：</strong>您的反馈会被保存，AI会根据反馈调整性格设置，提供更符合您期望的服务！
+          </p>
+        </div>
+
+        <div class="modal-actions">
+          <button class="btn-save" id="feedback-submit">提交反馈</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== JavaScript文件 ========== -->
+  <script src="js/scenic-data.js"></script>
+  <script src="js/image-mapping.js"></script>
+  <script src="js/ai-engine.js"></script>
+  <script src="js/app.js"></script>
+
+  <!-- ========== 额外的交互脚本 ========== -->
+  <script>
+    // 平滑滚动
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          target.scrollIntoView({
+            behavior: 'smooth'
+          });
+        }
+      });
+    });
+
+    // 导航栏高亮
+    window.addEventListener('scroll', function() {
+      const sections = document.querySelectorAll('.section, .hero');
+      const navLinks = document.querySelectorAll('.nav-link');
+      
+      let current = '';
+      sections.forEach(section => {
+        const sectionTop = section.offsetTop;
+        const sectionHeight = section.clientHeight;
+        if (scrollY >= (sectionTop - 200)) {
+          current = section.getAttribute('id');
+        }
+      });
+
+      navLinks.forEach(link => {
+        link.style.color = '#ffffff';
+        if (link.getAttribute('href') === `#${current}`) {
+          link.style.color = '#ff6b6b';
+        }
+      });
+    });
+
+    // 显示关于信息
+    function showAbout() {
+      alert('双龙风景区AI观光平台\n\n' +
+            '版本：1.0.0\n' +
+            '开源协议：MIT\n' +
+            '项目描述：一个开源的双龙风景区观光平台，' +
+            '集成了AI导游定制、智能问答和游客互动功能。\n\n' +
+            '主要功能：\n' +
+            '• 虚拟观光：带游客沉浸式游览双龙风景区\n' +
+            '• AI性格定制：游客可以自定义AI导游的性格\n' +
+            '• 智能问答：AI回答游客关于景区的各种问题\n' +
+            '• 反馈优化：游客可以提交建议来优化AI表现\n' +
+            '• 蝶变故事：展现"绿水青山就是金山银山"的发展实践\n\n' +
+            '欢迎访问GitHub仓库贡献代码！');
+    }
+
+    // 显示隐私政策
+    function showPrivacyPolicy() {
+      alert('隐私政策\n\n' +
+            '本网站尊重并保护所有使用服务的用户隐私权。\n\n' +
+            '1. 信息收集：本网站仅收集您通过反馈表单提交的信息，用于改进AI服务。\n' +
+            '2. 信息使用：收集的信息仅用于改进AI导游服务，不会分享给第三方。\n' +
+            '3. 数据存储：您的AI性格设置和反馈信息保存在浏览器LocalStorage中，清除浏览器数据会重置这些设置。\n' +
+            '4. Cookie使用：本网站不使用Cookie追踪用户。\n' +
+            '5. 联系我们：如有任何疑问，请通过邮箱联系我们。\n\n' +
+            '本隐私政策可能会不定期更新，请以最新版本为准。');
+    }
+
+    // 景点筛选
+    function filterAttractions(type) {
+      // 更新按钮状态
+      document.querySelectorAll('.filter-btn').forEach(btn => {
+        btn.classList.remove('active');
+      });
+      event.target.classList.add('active');
+
+      // 筛选景点
+      const attractions = ScenicData.attractions;
+      const container = document.getElementById('attractions-container');
+      
+      let filtered = attractions;
+      if (type !== 'all') {
+        filtered = attractions.filter(a => a.type === type);
+      }
+
+      // 重新渲染
+      container.innerHTML = filtered.map(attraction => `
+        <div class="attraction-card" onclick="showAttractionDetail(${attraction.id})">
+          <div class="attraction-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+            <div class="attraction-image-placeholder">
+              <i class="icon">🏞️</i>
+              <span>${attraction.name}</span>
+            </div>
+          </div>
+          <div class="attraction-info">
+            <h3>${attraction.name}</h3>
+            <div class="attraction-meta">
+              <span class="type">${attraction.type}</span>
+              <span class="rating">${'⭐'.repeat(attraction.rating)}</span>
+            </div>
+            <p class="attraction-desc">${attraction.description.substring(0, 80)}...</p>
+            <div class="attraction-features">
+              ${attraction.features.slice(0, 3).map(f => `<span class="feature-tag">${f}</span>`).join('')}
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    // 显示评价表单
+    function showReviewForm() {
+      const name = prompt('请输入您的称呼：');
+      if (!name) return;
+
+      const rating = prompt('请给景区评分（1-5）：');
+      if (!rating || rating < 1 || rating > 5) {
+        alert('评分必须是1-5之间的数字！');
+        return;
+      }
+
+      const content = prompt('请输入您的评价内容：');
+      if (!content) return;
+
+      // 添加到评价列表
+      const reviewsContainer = document.getElementById('reviews-container');
+      const newReview = document.createElement('div');
+      newReview.className = 'review-card';
+      newReview.innerHTML = `
+        <div class="review-header">
+          <span class="review-name">${name}（刚刚）</span>
+          <span class="review-rating">${'⭐'.repeat(parseInt(rating))}</span>
+        </div>
+        <div class="review-content">
+          <p>${content}</p>
+        </div>
+      `;
+
+      reviewsContainer.insertBefore(newReview, reviewsContainer.firstChild);
+      alert('感谢您的评价！您的评价会帮助其他游客更好地了解景区。');
+    }
+
+    // 显示快速问题
+    function showQuickQuestions() {
+      const questions = [
+        '双龙洞有什么好玩的？',
+        '门票多少钱？',
+        '怎么去景区？',
+        '有什么推荐的美食？',
+        '适合带小孩吗？',
+        '蝶变故事是什么？',
+        '推荐什么路线？',
+        '最佳旅游时间是什么时候？'
+      ];
+
+      let message = '💡 您可以问我这些问题：\n\n';
+      questions.forEach((q, i) => {
+        message += `${i+1}. ${q}\n`;
+      });
+      message += '\n直接点击聊天框输入您的问题吧！';
+
+      addMessageToChat('ai', message);
+      toggleChat();
+    }
+
+    // 页面加载完成后的初始化
+    window.addEventListener('load', function() {
+      console.log('页面加载完成！');
+      
+      // 可以在这里添加页面加载动画等
+      setTimeout(() => {
+        document.body.style.opacity = '1';
+      }, 100);
+
+      // 渲染评价
+      renderReviews();
+    });
+
+    // 渲染评价
+    function renderReviews() {
+      const container = document.getElementById('reviews-container');
+      if (!container || !ScenicData.reviews) return;
+
+      container.innerHTML = ScenicData.reviews.map(review => `
+        <div class="review-card">
+          <div class="review-header">
+            <span class="review-name">${review.name}</span>
+            <span class="review-date">${review.date}</span>
+          </div>
+          <div class="review-rating">
+            ${'⭐'.repeat(review.rating)}
+          </div>
+          <div class="review-content">
+            <p>${review.content}</p>
+          </div>
+        </div>
+      `).join('');
+    }
+  </script>
+</body>
+</html>
